@@ -1,0 +1,8 @@
+{
+  "url": "https://www.randstadusa.com/jobs/computer-and-mathematical-occupations/aws-cloud-network-operations-engineer/1337735",
+  "title": "AWS Cloud Network Operations Engineer",
+  "source": "Randstad",
+  "description": "We are seeking a talented AWS Cloud Network Operations Engineer to join our Technology Services team. This role focuses on ensuring high availability, exceptional performance, and secure connectivity across our cloud and hybrid architectures. You will play a vital role in providing L2/L3 operational support, troubleshooting intricate network elements, and driving infrastructure optimization.\n\nLocation: Telecommute (Philadelphia, PA)\nJob type: Contract\nSalary: $48.39 - $58.39 per hour\n\nResponsibilities:\n- Provide L2/L3 support for critical AWS networking components including VPCs, subnets, route tables, NAT Gateways, DNS, VPN, and Internet Gateways.\n- Configure and maintain robust network access controls using Security Groups and NACLs.\n- Monitor, isolate, and resolve network performance issues such as latency, packet loss, and connectivity errors.\n- Automate network provisioning and configurations utilizing infrastructure-as-code tools like Terraform or CloudFormation.\n\nQualifications:\n- 6 to 10 years of experience dedicated to AWS Networking components, including Route 53, WAF, endpoints, and hybrid connectivity (Site-to-Site VPN, Direct Connect).\n- 5 to 8 years of foundational experience in Java AWS cloud networking and operations.\n- Demonstrated mastery in monitoring and logging toolsets, such as CloudWatch, VPC Flow Logs, and CloudTrail.",
+  "filter_passed": true,
+  "warnings": []
+}

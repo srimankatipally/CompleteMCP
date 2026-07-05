@@ -1,0 +1,109 @@
+{
+  "Contact": {
+    "Name": "Sriman Katipally",
+    "Phone": "608-593-5873",
+    "Email": "srimank0156@gmail.com"
+  },
+  "Professional_Summary": "AWS Cloud Network Operations Engineer with 6 years of experience delivering L2/L3 support, hybrid connectivity, and infrastructure automation across AWS-native and multi-cloud environments. Deep expertise in VPC design, Security Groups, NACLs, Route 53, Direct Connect, Site-to-Site VPN, and CloudWatch observability. Proven track record automating network provisioning with Terraform and CloudFormation, enforcing least-privilege access controls, and resolving latency, packet loss, and connectivity issues at scale across healthcare, financial services, and enterprise domains.",
+  "Technical_Skills": {
+    "AWS_Cloud_Networking": "VPC, Subnets, Route Tables, NAT Gateways, Internet Gateways, Security Groups, NACLs, Transit Gateway, Direct Connect, Site-to-Site VPN, Route 53, AWS WAF, VPC Endpoints, CloudWatch, VPC Flow Logs, CloudTrail",
+    "Infrastructure_As_Code_And_Automation": "Terraform, CloudFormation, Ansible, Python, REST APIs",
+    "Monitoring_And_Observability": "CloudWatch, VPC Flow Logs, CloudTrail, Splunk, SolarWinds, Nagios, Wireshark, SNMP",
+    "Network_Security": "Palo Alto NGFW, Panorama, FortiGate, FortiManager, Check Point Firewalls, Cisco Firepower, Cloudflare WAF, Zscaler",
+    "Routing_And_Switching": "BGP, OSPF, EIGRP, VXLAN, MPLS, VRF, Cisco Nexus 9k/7k/5k, Cisco ACI, Arista Switches",
+    "Azure_Networking": "VNet, VPN Gateway, ExpressRoute, NSG",
+    "Data_Center_Technologies": "Spine-Leaf Architecture, VXLAN EVPN, Cisco UCS, SAN Switching (Cisco MDS, Brocade), VMware NSX",
+    "Load_Balancing": "F5 BIG-IP LTM/GTM, Citrix NetScaler",
+    "Wireless_Networking": "Cisco Meraki, Aruba Wireless, ClearPass, ClientMatch",
+    "Protocols": "TCP/IP, DNS, DHCP, IPsec, SSL/TLS, HTTP/HTTPS"
+  },
+  "Certifications": [
+    "AWS Certified Advanced Networking – Specialty (in progress)",
+    "CCNA",
+    "CCNP"
+  ],
+  "Professional_Experience": [
+    {
+      "Company": "Overlake Medical Center & Clinics",
+      "Role": "Senior Network Engineer",
+      "Location": "Washington",
+      "Duration": "Jun 2025 \u2013 Present",
+      "Responsibilities": [
+        "Engineered hybrid cloud connectivity using AWS Transit Gateway, Direct Connect, and Site-to-Site IPsec VPN failover, ensuring high availability for clinical workloads across on-premises data centers and AWS regions",
+        "Designed and maintained VPC architectures including subnets, route tables, NAT Gateways, Internet Gateways, and VPC endpoints to support secure, segmented application tiers",
+        "Configured Security Groups and NACLs to enforce least-privilege network access controls for healthcare workloads in compliance with HIPAA requirements",
+        "Deployed Route 53 private hosted zones and resolver rules to provide reliable DNS resolution across hybrid environments, replacing legacy Infoblox dependencies for cloud-hosted services",
+        "Collected and analyzed VPC Flow Logs and forwarded to Splunk for centralized traffic visibility, anomaly detection, and security incident investigation",
+        "Monitored AWS network performance using CloudWatch dashboards and metric alarms to detect latency spikes, packet loss, and throughput degradation",
+        "Integrated CloudTrail with Splunk for audit logging of API activity, supporting HIPAA compliance and security event correlation",
+        "Managed Palo Alto firewalls (PA-5250, PA-5280) using Panorama, implementing App-ID, Threat Prevention, URL filtering, and security policies",
+        "Integrated Cloudflare DNS, CDN, and WAF to protect healthcare web applications from DDoS and web-based threats",
+        "Supported Cisco ACI fabric with micro-segmentation policies to control east-west traffic in data center environments",
+        "Developed Ansible playbooks to automate firewall rule validation and network device configuration backups",
+        "Assisted with HIPAA compliance initiatives by providing network security evidence and audit documentation",
+        "Troubleshot application latency and connectivity issues across cloud and on-premises environments using packet captures and CloudWatch metrics",
+        "Participated in network capacity planning and performance optimization activities"
+      ]
+    },
+    {
+      "Company": "Fidelity Investments",
+      "Role": "Network Security Engineer",
+      "Location": "San Francisco",
+      "Duration": "Jun 2024 \u2013 May 2025",
+      "Responsibilities": [
+        "Automated AWS and Azure network provisioning using Terraform and CloudFormation templates for VPC/VNet creation, Security Group rules, route tables, and VPN gateway deployments, reducing provisioning time by 60%",
+        "Supported AWS and Azure networking environments with secure VPC/VNet design aligned to PCI-DSS requirements, configuring Security Groups, NACLs, and NSGs to control inbound/outbound traffic",
+        "Configured AWS Direct Connect and Azure ExpressRoute with BGP routing for reliable, low-latency hybrid connectivity between on-premises and cloud environments",
+        "Implemented centralized traffic inspection using Palo Alto VM-Series firewalls integrated with AWS Gateway Load Balancer for east-west and north-south cloud traffic",
+        "Used CloudWatch, VPC Flow Logs, and CloudTrail to monitor cloud network events, troubleshoot connectivity issues, and maintain compliance audit trails",
+        "Managed FortiGate firewalls using FortiManager, including VPNs and security profiles",
+        "Supported F5 BIG-IP LTM/GTM for load balancing and SSL offloading of financial applications",
+        "Configured Arista and Cisco Nexus switches in spine-leaf architecture for data center connectivity",
+        "Used SolarWinds and Splunk for network monitoring, alerting, and performance analysis",
+        "Performed packet captures using Wireshark to troubleshoot complex Layer 2 and Layer 3 issues",
+        "Integrated ServiceNow workflows for firewall change management and approvals",
+        "Provided support for disaster recovery testing and network failover validation",
+        "Maintained detailed network documentation and standard operating procedures"
+      ]
+    },
+    {
+      "Company": "AT&T",
+      "Role": "Network Engineer",
+      "Location": "New York",
+      "Duration": "Oct 2022 \u2013 May 2024",
+      "Responsibilities": [
+        "Supported enterprise WAN connectivity delivered via carrier-grade services, including MPLS Layer 3 VPN, Dedicated Internet Access (DIA), Ethernet Private Line (EPL), and broadband circuits",
+        "Configured and maintained BGP peering between enterprise WAN edge routers and service provider networks, implementing prefix lists, route maps, and traffic engineering policies",
+        "Managed redundant WAN circuits across geographically diverse sites to ensure high availability and business continuity",
+        "Coordinated circuit provisioning, turn-ups, upgrades, and migrations with carrier operations and NOC teams",
+        "Monitored WAN performance metrics such as latency, jitter, packet loss, and throughput to ensure adherence to service-level agreements (SLAs)",
+        "Implemented QoS policies on WAN edge devices to prioritize voice, video, and mission-critical application traffic",
+        "Supported SD-WAN deployments leveraging a mix of MPLS and internet-based circuits for optimized application routing",
+        "Troubleshot telecom-related issues including last-mile outages, BGP route flapping, MTU mismatches, and asymmetric routing",
+        "Integrated WAN connectivity with cloud providers using Direct Connect, ExpressRoute, and secure IPsec VPN tunnels",
+        "Validated carrier handoffs using packet captures and traffic analysis to confirm routing, MTU, and performance compliance",
+        "Performed circuit migrations from legacy MPLS networks to hybrid and internet-based WAN architectures",
+        "Supported WAN edge routing platforms such as Cisco ISR and ASR series routers",
+        "Participated in planned maintenance windows and coordinated testing during carrier network changes",
+        "Assisted with root cause analysis (RCA) and implemented corrective actions for recurring WAN incidents",
+        "Maintained accurate telecommunications documentation, including circuit inventories, diagrams, and escalation procedures"
+      ]
+    },
+    {
+      "Company": "Infosys",
+      "Role": "Network Engineer",
+      "Location": "Hyderabad",
+      "Duration": "Jun 2020 \u2013 Jul 2022",
+      "Responsibilities": [
+        "Supported multi-tenant enterprise networks using VRF and VLAN segmentation",
+        "Managed Cisco Meraki environments for multiple client networks via centralized dashboard",
+        "Deployed and supported SD-WAN solutions for client branch connectivity",
+        "Configured firewall policies, VPNs, and routing for small and mid-size enterprises",
+        "Monitored client networks using SolarWinds and Nagios",
+        "Performed troubleshooting for connectivity, performance, and security incidents",
+        "Assisted with client migrations to cloud and colocation environments",
+        "Maintained network documentation, diagrams, and asset inventories"
+      ]
+    }
+  ]
+}

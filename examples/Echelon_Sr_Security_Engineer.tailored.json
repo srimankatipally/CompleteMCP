@@ -1,0 +1,108 @@
+{
+  "Contact": {
+    "Name": "Sriman Katipally",
+    "Phone": "608-593-5873",
+    "Email": "srimank0156@gmail.com"
+  },
+  "Professional_Summary": "Senior Security Engineer with 6 years of enterprise security experience delivering firewall policy management, cloud security architecture, SIEM operations, vulnerability management, and compliance across healthcare, financial services, and managed services environments. Deep expertise in Palo Alto NGFW, FortiGate, Check Point, Cisco Firepower IDS/IPS, Zscaler, and CrowdStrike across multi-client MSSP-style engagements. Hands-on background in AWS and Azure cloud security, CIS and NIST framework hardening, HIPAA and PCI-DSS compliance, and incident response. Proven ability to manage security across numerous concurrent client environments with strong analytical and communication skills.",
+  "Technical_Skills": {
+    "Security_Technologies": "Palo Alto NGFW, Panorama, FortiGate, FortiManager, Check Point Firewalls, Cisco Firepower (IDS/IPS), Cloudflare WAF, Zscaler, CrowdStrike Falcon (EDR/MDR), SentinelOne, FortiEDR",
+    "Cloud_Security": "AWS (VPC, Transit Gateway, Direct Connect, CloudWatch, VPC Flow Logs, CloudTrail), Azure (VNet, ExpressRoute, VPN Gateway, NSG, Defender for Cloud), CSPM, Hybrid Cloud Security",
+    "SIEM_And_Detection": "Splunk (SIEM), IDS/IPS, MDR, SNMP, Log Analysis, Security Alerting",
+    "IAM_And_Access": "Cisco ISE (802.1x, Device Profiling, NAC), SSO, PAM, ClearPass, RADIUS, Role-Based Access Control",
+    "Compliance_And_Frameworks": "HIPAA, PCI-DSS, CIS Benchmarks, NIST CSF, SOC 2, ISO 27001, CMMC",
+    "Vulnerability_And_Risk": "Tenable Nessus, Vulnerability Scanning, Remediation Planning, Security Hardening, DLP",
+    "Network_Security": "BGP, OSPF, VXLAN, Cisco Nexus 9k/7k/5k, Cisco ACI, MPLS, VPN (Site-to-Site, Remote Access), VLAN Management, QoS",
+    "Automation_And_Scripting": "Ansible, Terraform, Python, REST APIs",
+    "Monitoring_And_Troubleshooting": "SolarWinds, Wireshark, Nagios, Packet Analysis, Hardware Telemetry"
+  },
+  "Certifications": [
+    "CCNP",
+    "CCNA",
+    "CCSP (in progress)"
+  ],
+  "Professional_Experience": [
+    {
+      "Company": "Overlake Medical Center & Clinics",
+      "Role": "Senior Network Engineer",
+      "Location": "Washington",
+      "Duration": "Jun 2025 \u2013 Present",
+      "Responsibilities": [
+        "Managed Palo Alto firewalls (PA-5250, PA-5280) using Panorama, implementing App-ID, Threat Prevention, URL filtering, and security zone policies; applied CIS configuration benchmarks and NIST CSF hardening standards across network infrastructure",
+        "Conducted regular vulnerability scans using Tenable Nessus across servers, network devices, and cloud assets; developed and tracked remediation plans to resolve critical and high findings against CIS and NIST benchmarks",
+        "Utilized CSPM tooling to continuously assess cloud security posture across AWS and Azure environments, identifying misconfigurations, enforcing least-privilege IAM policies, and remediating compliance gaps",
+        "Implemented Cisco ISE for RADIUS authentication, 802.1x device profiling, and role-based network access control, enforcing access policies across wired and wireless infrastructure",
+        "Deployed and managed Splunk as the centralized SIEM, ingesting firewall logs, VPC Flow Logs, and endpoint telemetry for real-time threat detection, alerting, and security analytics",
+        "Participated in incident response planning and tabletop exercises, developing IR playbooks for network intrusion, malware, and cloud security incidents aligned to NIST IR framework",
+        "Designed and supported hybrid cloud connectivity between on-prem infrastructure and AWS using Transit Gateway, Direct Connect, and IPsec VPN failover",
+        "Integrated Cloudflare DNS, CDN, and WAF to protect healthcare web applications from DDoS, web-based threats, and content injection attacks",
+        "Supported Cisco ACI fabric with micro-segmentation policies for east-west traffic control and zero-trust network access within data center environments",
+        "Configured VXLAN EVPN on Cisco Nexus 9300 switches to support scalable multi-tenant workloads",
+        "Developed Ansible playbooks to automate firewall rule validation, configuration backups, and security compliance checks",
+        "Assisted with HIPAA compliance initiatives — providing network security evidence, audit documentation, and control validation to support external assessments",
+        "Troubleshot application latency, connectivity, and security incidents across cloud and on-prem environments",
+        "Collaborated with cross-functional IT teams to integrate security controls into infrastructure changes and maintain security documentation and operational procedures"
+      ]
+    },
+    {
+      "Company": "Fidelity Investments",
+      "Role": "Network Security Engineer",
+      "Location": "San Francisco",
+      "Duration": "Jun 2024 \u2013 May 2025",
+      "Responsibilities": [
+        "Deployed and managed CrowdStrike Falcon EDR across enterprise endpoints, integrating endpoint detection and response telemetry into Splunk SIEM for centralized threat correlation and MDR workflows",
+        "Implemented DLP policies across cloud storage, email, and SaaS platforms and configured IAM controls including SSO federation and PAM to prevent data exfiltration and enforce least-privilege access aligned to PCI-DSS requirements",
+        "Supported AWS and Azure networking environments with secure VPC/VNet design aligned to PCI-DSS requirements, monitoring cloud activity via CloudWatch and VPC Flow Logs",
+        "Implemented centralized traffic inspection using Palo Alto VM-Series NGFW in cloud environments, enforcing security zone policy and content filtering for east-west and north-south traffic",
+        "Managed FortiGate firewalls using FortiManager, including site-to-site and remote access VPNs, security profiles, and IPS policy tuning",
+        "Configured Direct Connect and ExpressRoute connectivity with BGP routing for reliable and secure hybrid cloud access",
+        "Conducted security reviews and hardening activities for network infrastructure, applying CIS Level 1 and Level 2 benchmarks to firewall, switching, and cloud configurations",
+        "Used SolarWinds and Splunk for SIEM monitoring, alerting, and security performance analysis to support proactive threat identification and capacity planning",
+        "Performed packet captures using Wireshark to troubleshoot complex Layer 2, Layer 3, and security-related issues",
+        "Automated security deployment and compliance validation using Terraform and Ansible across Azure and network infrastructure",
+        "Integrated ServiceNow workflows for security change management, audit trails, and approval processes",
+        "Provided support for disaster recovery testing and network failover validation",
+        "Maintained detailed security documentation, network diagrams, and standard operating procedures"
+      ]
+    },
+    {
+      "Company": "AT&T",
+      "Role": "Network Engineer",
+      "Location": "New York",
+      "Duration": "Oct 2022 \u2013 May 2024",
+      "Responsibilities": [
+        "Supported enterprise WAN connectivity via MPLS L3 VPN, Dedicated Internet Access, Ethernet Private Line, and broadband circuits across geographically dispersed locations",
+        "Configured and maintained BGP peering between enterprise WAN edge routers and service provider networks, implementing prefix lists, route maps, and traffic engineering policies",
+        "Managed redundant WAN circuits across diverse sites to ensure high availability and business continuity",
+        "Implemented QoS policies on WAN edge devices to prioritize voice, video, and mission-critical application traffic",
+        "Monitored WAN performance metrics — latency, jitter, packet loss, throughput — ensuring SLA adherence and proactive degradation detection",
+        "Supported SD-WAN deployments leveraging MPLS and internet circuits for optimized application routing",
+        "Troubleshot BGP route flapping, MTU mismatches, asymmetric routing, and connectivity issues using Wireshark packet analysis",
+        "Validated carrier handoffs using packet captures and traffic analysis to confirm routing, MTU, and performance compliance",
+        "Integrated WAN connectivity with cloud providers using Direct Connect, ExpressRoute, and IPsec VPN tunnels",
+        "Supported WAN edge routing platforms including Cisco ISR and ASR series routers",
+        "Coordinated circuit provisioning, turn-ups, upgrades, and migrations with carrier operations and NOC teams",
+        "Participated in planned maintenance windows and coordinated testing during carrier network changes",
+        "Assisted with root cause analysis and implemented corrective actions for recurring WAN incidents",
+        "Maintained accurate telecommunications documentation including circuit inventories, diagrams, and escalation procedures",
+        "Performed circuit migrations from legacy MPLS networks to hybrid and internet-based WAN architectures"
+      ]
+    },
+    {
+      "Company": "Infosys",
+      "Role": "Network Engineer",
+      "Location": "Hyderabad",
+      "Duration": "Jun 2020 \u2013 Jul 2022",
+      "Responsibilities": [
+        "Served as a managed services security and network engineer simultaneously supporting multiple enterprise clients, managing firewall policies, VPNs, and security configurations across diverse client environments",
+        "Performed security assessments and hardening activities for client network infrastructure, applying CIS configuration benchmarks and remediating identified vulnerabilities across firewalls, switches, and endpoints",
+        "Managed Cisco Meraki environments for multiple client networks including switching, wireless, and SD-WAN via centralized dashboard",
+        "Configured firewall policies, site-to-site VPNs, and routing for small and mid-size enterprise clients",
+        "Monitored client networks using SolarWinds and Nagios, building alerting workflows and maintaining security and performance baselines",
+        "Performed troubleshooting for connectivity, security incidents, and performance degradation across multi-vendor client environments",
+        "Assisted with client migrations to cloud and colocation environments, ensuring security controls were maintained throughout transitions",
+        "Maintained security documentation, network diagrams, and asset inventories for multiple client portfolios"
+      ]
+    }
+  ]
+}

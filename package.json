@@ -1,0 +1,23 @@
+{
+  "name": "mcp-resumemaker-complete",
+  "version": "2.0.0",
+  "description": "Self-contained MCP server for resume tailoring — scrape JDs, validate, build DOCX, plus bundled tailoring rules and skills (list_skills/get_skill).",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "mcp-resumemaker-complete": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "postinstall": "node -e \"['jds','data','resumes'].forEach(d=>require('fs').mkdirSync(d,{recursive:true}))\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "docx": "^9.0.0",
+    "dotenv": "^16.6.1",
+    "zod": "^3.24.0"
+  }
+}

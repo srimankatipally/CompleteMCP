@@ -1,0 +1,107 @@
+{
+  "Contact": {
+    "Name": "Sriman Katipally",
+    "Phone": "608-593-5873",
+    "Email": "srimank0156@gmail.com"
+  },
+  "Professional_Summary": "Senior Network Security Engineer with 6 years of enterprise experience and deep hands-on expertise in Palo Alto NGFW platforms — PA-5250, PA-5280, Panorama, App-ID, Threat Prevention, WildFire, GlobalProtect VPN, and zone-based security policy. Proven track record executing production firewall changes independently, driving network security modernization, and maintaining compliance in highly regulated environments including healthcare (HIPAA, NIST 800-171) and financial services (PCI-DSS). Strong background in network segmentation, VPN administration, Cisco ISE, Ansible security automation, and hybrid cloud security across AWS and Azure.",
+  "Technical_Skills": {
+    "Palo_Alto_Technologies": "Palo Alto NGFW (PA-5250, PA-5280), Panorama, App-ID, Threat Prevention, WildFire, URL Filtering, Security Profiles, Zone-Based Policy, GlobalProtect VPN, Prisma Access, Cortex XDR, Security Policy Management",
+    "Network_Security_And_Firewall": "FortiGate, FortiManager, Check Point Firewalls, Cisco Firepower (IDS/IPS), Cloudflare WAF, Zscaler, NGFW Policy, Content Filtering, Security Zoning",
+    "Network_Segmentation_And_Access": "Cisco ACI (Micro-Segmentation), VXLAN EVPN, Cisco ISE (802.1x, RADIUS, Device Profiling, NAC), VRF Isolation, Zero-Trust Network Access",
+    "Cloud_And_Hybrid_Networking": "AWS (VPC, Transit Gateway, Direct Connect, VPC Flow Logs, CloudWatch), Azure (VNet, ExpressRoute, VPN Gateway, NSG), Hybrid IPsec VPN, BGP for Cloud Connectivity",
+    "Compliance_And_Frameworks": "HIPAA, PCI-DSS, NIST 800-171, CMMC, CIS Benchmarks, Security Audit Documentation",
+    "Automation_And_Scripting": "Ansible, Terraform, Python, REST APIs, Security Automation",
+    "Routing_And_Switching": "BGP, OSPF, EIGRP, MPLS, VRF, Cisco Nexus 9k/7k/5k (NX-OS), Cisco ISR/ASR, Arista, VLAN Management, QoS",
+    "Monitoring_And_Troubleshooting": "Splunk, SolarWinds, Wireshark, Nagios, SNMP, CloudWatch, Packet Analysis, RCA"
+  },
+  "Certifications": [
+    "CCNP",
+    "CCNA"
+  ],
+  "Professional_Experience": [
+    {
+      "Company": "Overlake Medical Center & Clinics",
+      "Role": "Senior Network Engineer",
+      "Location": "Washington",
+      "Duration": "Jun 2025 \u2013 Present",
+      "Responsibilities": [
+        "Administered Palo Alto NGFW (PA-5250, PA-5280) using Panorama across a highly regulated healthcare enterprise — implementing App-ID, Threat Prevention, WildFire, URL filtering, and zone-based security policies; executed production firewall policy changes, security profile updates, and infrastructure modifications independently",
+        "Implemented and maintained network segmentation strategies using Cisco ACI micro-segmentation, Panorama security zone policy, and VRF-based isolation to enforce least-privilege network access and control east-west traffic across data center and campus environments",
+        "Administered GlobalProtect remote access VPN and site-to-site IPsec VPN infrastructure, supporting secure remote workforce connectivity and inter-site tunnels across Palo Alto and Cisco ISR/ASR platforms",
+        "Performed Palo Alto software upgrades, content-pack updates, and hotfix patching in production environments, following change management procedures and maintaining lifecycle documentation",
+        "Implemented Cisco ISE for RADIUS authentication, 802.1x device profiling, and role-based network access control, integrating with Panorama for coordinated access policy enforcement",
+        "Designed and supported hybrid cloud connectivity between on-prem infrastructure and AWS using Transit Gateway, Direct Connect, and IPsec VPN failover, with VPC Flow Logs forwarded to Splunk for security monitoring",
+        "Integrated Cloudflare DNS, CDN, and WAF to protect healthcare web applications from DDoS and web-based threats",
+        "Supported Cisco ACI fabric for policy-driven east-west traffic control and network segmentation within data center environments",
+        "Configured VXLAN EVPN on Cisco Nexus 9300 (NX-OS) for scalable multi-tenant workload isolation",
+        "Developed Ansible playbooks to automate firewall rule validation, configuration backups, OS and content-pack lifecycle management, and security compliance checks across PA-Series platforms",
+        "Assisted with HIPAA compliance initiatives and NIST 800-171 security control reviews, providing network security evidence, audit documentation, and control mapping to support regulatory assessments",
+        "Monitored network health and performance using SolarWinds and CloudWatch, maintaining baselines and supporting capacity planning",
+        "Troubleshot complex network connectivity and security incidents — performing root cause analysis, packet-level investigation with Wireshark, and implementing corrective actions",
+        "Maintained technical documentation for firewall configurations, network architecture, change records, and operational procedures"
+      ]
+    },
+    {
+      "Company": "Fidelity Investments",
+      "Role": "Network Security Engineer",
+      "Location": "San Francisco",
+      "Duration": "Jun 2024 \u2013 May 2025",
+      "Responsibilities": [
+        "Implemented centralized traffic inspection using Palo Alto VM-Series NGFW managed through Panorama, enforcing zone-based security policy, App-ID, and Threat Prevention profiles for east-west and north-south cloud traffic",
+        "Administered Cisco ISE for 802.1x device profiling and RADIUS-based network access control in multi-site enterprise environments",
+        "Managed FortiGate firewalls using FortiManager, including site-to-site and remote access VPN configurations and security profile management",
+        "Supported AWS and Azure cloud security with secure VPC/VNet design, Direct Connect, and ExpressRoute connectivity aligned to PCI-DSS requirements",
+        "Configured and maintained BGP routing for Direct Connect and ExpressRoute hybrid cloud access, ensuring reliable and policy-compliant connectivity",
+        "Configured Arista and Cisco Nexus switches in spine-leaf architecture with QoS policies for time-sensitive traffic",
+        "Assisted with Cisco Meraki wireless deployments, 802.1x authentication, RF optimization, and WPA3 security",
+        "Used Splunk for security monitoring, threat detection alerting, and performance analysis",
+        "Performed packet captures using Wireshark to troubleshoot complex Layer 2, Layer 3, and security-related issues and conduct root cause analysis",
+        "Automated Azure network and security deployments using Terraform and Ansible",
+        "Integrated ServiceNow workflows for firewall change management, audit trails, and security approval processes",
+        "Provided support for disaster recovery testing and network failover validation",
+        "Collaborated with infrastructure and security teams on strategic network modernization and compliance initiatives",
+        "Maintained detailed network documentation, security diagrams, and standard operating procedures"
+      ]
+    },
+    {
+      "Company": "AT&T",
+      "Role": "Network Engineer",
+      "Location": "New York",
+      "Duration": "Oct 2022 \u2013 May 2024",
+      "Responsibilities": [
+        "Supported enterprise WAN connectivity via MPLS L3 VPN, Dedicated Internet Access, Ethernet Private Line, and broadband circuits across geographically dispersed locations",
+        "Configured and maintained BGP peering between enterprise WAN edge routers and service provider networks, implementing prefix lists, route maps, and traffic engineering policies",
+        "Managed redundant WAN circuits across diverse sites to ensure high availability and business continuity",
+        "Implemented QoS policies on WAN edge devices to prioritize voice, video, and mission-critical application traffic",
+        "Monitored WAN performance metrics — latency, jitter, packet loss, throughput — to ensure SLA adherence",
+        "Supported SD-WAN deployments leveraging MPLS and internet circuits for optimized application routing",
+        "Troubleshot BGP route flapping, MTU mismatches, asymmetric routing, and connectivity issues using Wireshark packet analysis; conducted root cause analysis and implemented corrective actions",
+        "Validated carrier handoffs using packet captures to confirm routing, MTU, and performance compliance",
+        "Integrated WAN connectivity with cloud providers using Direct Connect, ExpressRoute, and IPsec VPN tunnels",
+        "Supported WAN edge routing platforms including Cisco ISR and ASR series routers",
+        "Coordinated circuit provisioning, turn-ups, upgrades, and migrations with carrier operations and NOC teams",
+        "Participated in planned maintenance windows with testing, documentation, and rollback procedures",
+        "Assisted with root cause analysis and corrective action implementation for recurring WAN incidents",
+        "Maintained accurate telecommunications documentation including circuit inventories, network diagrams, and escalation procedures",
+        "Performed circuit migrations from legacy MPLS networks to hybrid and internet-based WAN architectures"
+      ]
+    },
+    {
+      "Company": "Infosys",
+      "Role": "Network Engineer",
+      "Location": "Hyderabad",
+      "Duration": "Jun 2020 \u2013 Jul 2022",
+      "Responsibilities": [
+        "Supported multi-tenant enterprise networks using VRF and VLAN segmentation across multiple client environments",
+        "Managed Cisco Meraki environments for multiple client networks via centralized dashboard",
+        "Deployed and supported SD-WAN solutions for client branch connectivity",
+        "Configured firewall policies, VPNs, and routing for small and mid-size enterprises",
+        "Monitored client networks using SolarWinds and Nagios",
+        "Performed troubleshooting for connectivity, performance, and security incidents",
+        "Assisted with client migrations to cloud and colocation environments",
+        "Maintained network documentation, diagrams, and asset inventories"
+      ]
+    }
+  ]
+}
